@@ -18,7 +18,7 @@ A static, responsive portfolio for the independent NiXBi project team. English i
 - NIXBI Community is the public creator tool. It builds open ZIP packages and is planned to support a separate encrypted Community package format; its final suffix and key model require a dedicated specification.
 
 ## Add any number of launcher screenshots
-Put image files in `assets/launcher/` and list them in `assets/launcher/screenshots.json`. There is no fixed limit and filenames can be anything, including `settings-final.webp` or `radial-menu-2026.png`. Each item needs a `src`; `alt` and `caption` are optional. If `caption` is omitted, no caption is shown. Missing or invalid files are ignored, with no placeholder cards displayed.
+Put image files in `assets/launcher/` and list them in `assets/launcher/screenshots.json`. There is no fixed limit and filenames can be anything, including `settings-final.webp` or `hub-settings-2026.png`. Each item needs a `src`; `alt` and `caption` are optional. If `caption` is omitted, no caption is shown. Missing or invalid files are ignored, with no placeholder cards displayed.
 
 Example entry: `{ "src": "assets/launcher/settings-final.webp", "alt": "Launcher settings screen" }`. Add as many entries to the `screenshots` array as you want.
 
