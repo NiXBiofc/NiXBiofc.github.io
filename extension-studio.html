@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050706">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta name="description" content="NIXBI Extension Studio is the internal developer tool for validating, building, and signing official NIXBI extension packages.">
+  <title>NIXBI Extension Studio — NiXBi</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-title-key="title_studio">
+  <div class="site-scene" aria-hidden="true">
+    <div class="scene-gradient" data-parallax="0.14"></div>
+    <div class="scene-grid" data-parallax="0.12"></div>
+    <div class="scene-orb orb-one" data-parallax="0.18"></div>
+    <div class="scene-orb orb-two" data-parallax="0.12"></div>
+    <div class="scene-orb orb-three" data-parallax="0.15"></div>
+  </div>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+  <header class="site-header wrap">
+    <a class="brand" href="index.html" aria-label="NiXBi home"><span class="brand-mark">N</span><span>NiXBi <em>Studio</em></span></a>
+    <nav aria-label="Main navigation">
+      <a href="index.html#projects" data-open-projects data-i18n="nav_projects">Explore projects</a>
+      <a href="vacancies.html">Вакансии</a>
+      <a href="index.html#about" data-i18n="nav_about">About</a>
+      <a href="privacy.html" data-i18n="nav_privacy">Privacy</a>
+      <a href="terms.html" data-i18n="nav_terms">Terms</a>
+      <button class="language-toggle" type="button" data-lang-toggle aria-label="Switch language" title="Switch language">RU</button>
+      <a class="nav-github" href="https://github.com/NiXBiofc" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main class="wrap detail-page">
+    <a class="back-link" href="index.html#projects" data-open-projects><span>←</span> <span data-i18n="back_projects">Back to projects</span></a>
+    <section class="product-hero product-hero-launcher">
+      <div class="product-hero-copy">
+        <p class="eyebrow"><span class="category-tag" data-i18n="tag_internal">INTERNAL DEVELOPER TOOL</span><span data-i18n="studio_platform">INTERNAL TOOL · OFFICIAL PACKAGES</span></p>
+        <h1>NIXBI <span>Extension Studio</span></h1>
+        <p class="product-lead" data-i18n="studio_lead">NIXBI Extension Studio is an optional internal extension for NIXBI developers. It validates projects and builds official .nixbi packages.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="launcher.html#addons"><span data-i18n="back_to_launcher">Explore NIXBI Launcher</span><span>↗</span></a>
+          <a class="button button-quiet" href="nixbi-community.html"><span data-i18n="community_parent_title">Public package tool</span><span>↗</span></a>
+        </div>
+        <div class="hero-footnote" data-i18n="studio_status_note">Access is limited to NIXBI developer accounts with the required permissions.</div>
+      </div>
+      <div class="product-showcase studio-showcase">
+        <div class="builder-window">
+          <div class="builder-window-top"><span>NIXBI / EXTENSION STUDIO</span><b>DEV ACCESS</b></div>
+          <div class="builder-flow">
+            <div class="builder-node"><b>PROJECT</b><small>manifest · files · resources</small></div>
+            <span class="builder-arrow">→</span>
+            <div class="builder-node"><b>VALIDATE</b><small>structure · permissions</small></div>
+            <span class="builder-arrow">→</span>
+            <div class="builder-node"><b>BUILD</b><small>.nixbi · release metadata</small></div>
+          </div>
+          <div class="builder-signature"><span>Protected publisher signing</span><b>TRUSTED RELEASE</b></div>
+        </div>
+      </div>
+    </section>
+    <section class="detail-section">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="studio_features_kicker">FROM PROJECT TO OFFICIAL PACKAGE</p>
+        <h2 data-i18n="studio_features_title">Build carefully. Sign through trusted infrastructure.</h2>
+        <p data-i18n="studio_features_intro">The Studio is a developer workflow, not a public package editor.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card"><span class="feature-icon">✓</span><span class="feature-index">01 / VALIDATE</span><h3 data-i18n="studio_validate_title">Project and manifest validation</h3><p data-i18n="studio_validate_copy">Check project structure, manifest fields, dependencies, permissions, and compatibility.</p></article>
+        <article class="feature-card"><span class="feature-icon">▣</span><span class="feature-index">02 / PACKAGE</span><h3 data-i18n="studio_build_title">Official .nixbi builds</h3><p data-i18n="studio_build_copy">Build official releases with metadata and a diagnostic report.</p></article>
+        <article class="feature-card"><span class="feature-icon">⌑</span><span class="feature-index">03 / SIGN</span><h3 data-i18n="studio_sign_title">Protected publisher signing</h3><p data-i18n="studio_sign_copy">Official packages are signed through protected NIXBI infrastructure.</p></article>
+      </div>
+    </section>
+    <section class="detail-section">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="studio_categories_title">Release categories and access</p>
+        <h2 data-i18n="studio_categories_title">Release categories and access</h2>
+        <p data-i18n="studio_categories_copy">Current, Legacy, Beta, and Dev are release categories and access metadata, not separate package containers.</p>
+      </div>
+      <div class="package-format-row">
+        <span class="package-format">CURRENT<small>regular official release</small></span>
+        <span class="package-format">LEGACY<small>previous official versions</small></span>
+        <span class="package-format">BETA<small>permission required</small></span>
+        <span class="package-format">DEV<small>developer permission required</small></span>
+      </div>
+    </section>
+    <section class="callout-panel">
+      <span class="callout-mark">i</span>
+      <div>
+        <h2 data-i18n="studio_security_title">A signature is not an entitlement</h2>
+        <p data-i18n="studio_security_copy">A valid publisher signature proves the package publisher and integrity. Account access is checked separately.</p>
+        <p data-i18n="studio_dev_note">Dev builds remain official .nixbi packages marked with the Dev release category. The current specification does not define a separate .nixbi.dev file extension.</p>
+      </div>
+    </section>
+    <section class="closing-banner">
+      <div><p class="eyebrow" data-i18n="parent_product">PARENT PRODUCT</p><h2 data-i18n="studio_parent_title">An internal extension for NIXBI developers.</h2><p data-i18n="studio_parent_copy">Extension Studio is separate from the base Launcher.</p></div>
+      <a class="button button-primary" href="launcher.html"><span data-i18n="view_launcher">View launcher</span><span>↗</span></a>
+    </section>
+  </main>
+  <footer class="site-footer wrap">
+    <a class="brand footer-brand" href="index.html"><span class="brand-mark">N</span><span>NiXBi <em>Studio</em></span></a>
+    <span data-i18n="footer_line">Independent projects, built step by step.</span>
+    <div class="footer-links"><a href="index.html#projects" data-open-projects data-i18n="nav_projects">Explore projects</a><a href="privacy.html" data-i18n="nav_privacy">Privacy</a><a href="terms.html" data-i18n="nav_terms">Terms</a><a href="mailto:nixbi.org@gmail.com" data-i18n="footer_support">Support &amp; questions: nixbi.org@gmail.com</a></div>
+  </footer>
+  <script src="site.js" defer></script>
+</body>
+</html>
