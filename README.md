@@ -14,7 +14,7 @@ A static, responsive portfolio for the independent NiXBi project team. English i
 - `styles.css`, `site.js` — site design and interactions
 
 ## NIXBI package tools
-- NIXBI Extension Studio is an internal developer-only tool for validating and signing official `.nixbi` releases through protected publisher infrastructure. Dev is a release category, not a separate `.nixbi.dev` suffix.
+- NIXBI Extension Studio is the internal developer-only evolution of the Package Builder. It validates projects and builds official `.nixbi` releases; publisher signing remains disabled until the protected signer, developer-entitlement service, and trust anchor are connected. Dev is a release category, not a separate `.nixbi.dev` suffix.
 - NIXBI Community is the public creator tool. It builds open ZIP packages and is planned to support a separate encrypted Community package format; its final suffix and key model require a dedicated specification.
 
 ## Add any number of launcher screenshots
